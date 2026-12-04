@@ -84,3 +84,47 @@ body.motion-paused *,body.motion-paused *::before,body.motion-paused *::after{an
 .carousel-controls{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:12px;flex-wrap:wrap}.carousel-control{width:42px;height:42px;border-radius:50%;border:1px solid rgba(var(--accent-rgb),.4);background:rgba(var(--accent-rgb),.07);color:var(--accent);font-size:22px;cursor:pointer;transition:.25s}.carousel-control:hover{background:var(--accent);color:#080816;box-shadow:0 0 22px rgba(var(--accent-rgb),.35)}.carousel-dots{display:flex;gap:9px;align-items:center}.carousel-dot{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:#555574;cursor:pointer;transition:.25s}.carousel-dot.active{width:23px;border-radius:8px;background:var(--accent);box-shadow:0 0 12px var(--accent)}.carousel-auto{border:1px solid rgba(255,255,255,.13);border-radius:20px;background:rgba(255,255,255,.04);padding:10px 14px;color:#c7c7df;font-size:9px;font-weight:800;letter-spacing:1px;cursor:pointer}.carousel-auto:hover{border-color:rgba(var(--accent-rgb),.5);color:var(--accent)}.carousel-note{text-align:center;color:#777895;font-size:8px;letter-spacing:1.5px;margin:24px 0 0}
 @media(max-width:700px){.carousel-section{padding:75px 0}.carousel-stage{height:340px;perspective:900px}.carousel-ring{transform:scale(.88) rotateY(0deg)}.carousel-card{width:215px;height:285px}.carousel-controls{gap:12px}.carousel-auto{margin-left:4px}}
 @media(prefers-reduced-motion:reduce){.carousel-ring,.carousel-control,.carousel-dot{transition:none!important}}
+
+
+/* ── CINEMATIC POLISH / EFECTO 3D ───────────────────────────── */
+:root{--panel-glass:rgba(15,16,38,.68);--edge-glow:rgba(var(--accent-rgb),.24)}
+body{background:#060711;letter-spacing:.01em}
+body::before{z-index:-2;background:radial-gradient(ellipse at 50% -12%,rgba(112,78,255,.22),transparent 46%),radial-gradient(ellipse at 100% 45%,rgba(31,207,235,.095),transparent 34%),radial-gradient(ellipse at 0% 78%,rgba(165,73,255,.09),transparent 30%),linear-gradient(180deg,#070814 0%,#080918 48%,#070713 100%)}
+.topbar{background:rgba(7,8,20,.72);border-bottom-color:rgba(160,174,255,.12);box-shadow:0 8px 35px rgba(0,0,0,.18)}
+.brand{letter-spacing:1.8px}.brand-mark{border-radius:10px;box-shadow:0 0 18px rgba(var(--accent-rgb),.35),0 0 42px rgba(163,108,255,.15)}
+.nav-links a{position:relative;padding:9px 0}.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:1px;height:1px;background:linear-gradient(90deg,var(--accent),#b46cff);transition:right .28s}.nav-links a:hover::after{right:0}
+.hero{min-height:690px;padding-top:75px}.hero-copy{position:relative;z-index:2}.hero-title{font-size:clamp(46px,6.4vw,84px);line-height:1.04;text-shadow:0 0 55px rgba(var(--accent-rgb),.12)}.hero-description{max-width:490px;color:#b0b2cc}
+.hero-visual{isolation:isolate}.hero-visual::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(83,92,255,.17),rgba(48,204,255,.06) 38%,transparent 70%);filter:blur(16px);z-index:-1;animation:core-breathe 7s ease-in-out infinite}
+.orbit{border-color:rgba(var(--accent-rgb),.27);box-shadow:0 0 28px rgba(var(--accent-rgb),.07),inset 0 0 25px rgba(var(--accent-rgb),.05)}
+.orbit-two{border-color:rgba(176,120,255,.36)}.energy-ring{border-color:rgba(var(--accent-rgb),.68);box-shadow:0 0 22px rgba(var(--accent-rgb),.65),inset 0 0 25px rgba(var(--accent-rgb),.32)}
+.cube-scene{filter:drop-shadow(0 0 28px rgba(var(--accent-rgb),.24)) drop-shadow(0 0 65px rgba(154,91,255,.16))}
+.face{background:linear-gradient(145deg,rgba(var(--accent-rgb),.2),rgba(116,75,255,.17) 55%,rgba(255,255,255,.035));border-color:rgba(var(--accent-rgb),.9);box-shadow:inset 0 0 42px rgba(var(--accent-rgb),.14),0 0 18px rgba(var(--accent-rgb),.08)}
+.floating-chip{background:rgba(12,15,34,.72);border-color:rgba(166,158,255,.28);box-shadow:0 12px 34px rgba(0,0,0,.22),0 0 24px rgba(var(--accent-rgb),.08)}
+.btn{border-radius:8px}.btn-primary{background:linear-gradient(110deg,var(--accent),#9f91ff 62%,#d18bff);box-shadow:0 8px 28px rgba(var(--accent-rgb),.17),inset 0 1px rgba(255,255,255,.35)}
+.btn-ghost{background:rgba(255,255,255,.035);backdrop-filter:blur(12px)}
+.section-heading h2,.feature-heading h2{letter-spacing:-1.8px}
+.effect-card,.control-panel,.playground-controls{background:linear-gradient(145deg,rgba(22,23,49,.78),rgba(9,10,25,.82));border-color:rgba(177,184,255,.13);box-shadow:inset 0 1px rgba(255,255,255,.035)}
+.effect-card{border-radius:14px}.effect-card:hover{transform:translateY(-7px);border-color:rgba(var(--accent-rgb),.5);box-shadow:0 25px 65px rgba(0,0,0,.34),0 0 35px rgba(var(--accent-rgb),.09)}
+.nebula-art,.prism-art,.glitch-art,.waves-art,.portal-art,.matrix-art{border:1px solid rgba(255,255,255,.055);border-radius:9px}
+.lab-section{background:linear-gradient(180deg,transparent,rgba(46,35,94,.17),rgba(13,23,55,.2),transparent);border-color:rgba(166,167,255,.08)}
+.lab-preview,.playground-stage{border-color:rgba(var(--accent-rgb),.28);box-shadow:inset 0 0 65px rgba(var(--accent-rgb),.035),0 18px 55px rgba(0,0,0,.14)}
+.control-panel,.playground-controls{backdrop-filter:blur(18px)}
+.carousel-section{background:radial-gradient(ellipse at 50% 45%,rgba(67,50,133,.16),transparent 58%),linear-gradient(180deg,rgba(12,12,31,.2),rgba(16,14,38,.4),rgba(12,12,31,.2));border-color:rgba(166,167,255,.08)}
+.carousel-card{border-color:rgba(var(--accent-rgb),.38);background:linear-gradient(150deg,rgba(31,31,70,.96),rgba(8,10,27,.98) 72%);box-shadow:0 24px 70px rgba(0,0,0,.5),inset 0 1px rgba(255,255,255,.14),0 0 30px rgba(var(--accent-rgb),.09)}
+.feature-row{border-color:rgba(177,184,255,.14);background:rgba(13,14,32,.35);backdrop-filter:blur(12px)}
+.feature-item:hover{background:linear-gradient(145deg,rgba(var(--accent-rgb),.07),rgba(163,108,255,.035))}
+.final-cta{isolation:isolate}.cta-orb{background:linear-gradient(90deg,var(--accent),#9e65ff);opacity:.13}
+.footer{border-top-color:rgba(177,184,255,.12)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:900px){.hero{min-height:630px}.hero-title{font-size:clamp(42px,6vw,66px)}}
+@media(max-width:650px){
+ .hero{padding-top:48px}.hero-title{font-size:clamp(40px,11vw,62px);line-height:1.06}
+ .hero-visual{overflow:visible}.hero-bottom-line{gap:8px}
+ .effect-card:hover{transform:translateY(-3px)}
+ .lab-preview,.playground-stage{box-shadow:inset 0 0 40px rgba(var(--accent-rgb),.035)}
+ .carousel-section{overflow:hidden}.carousel-stage{height:330px}
+ .footer{backdrop-filter:blur(12px)}
+}
+@media(hover:none){.effect-card:hover{transform:none;box-shadow:none}}
+@media(prefers-reduced-motion:reduce){.hero-visual::before{animation:none}}
+/* ── END CINEMATIC POLISH ────────────────────────────────────── */
